@@ -1,0 +1,120 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¶ÃVision V5.24.2.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 1, 1, LIC=Y2B1Q-N6KZR-ZE5H2-9PIHL-I3FT8-3VMFX
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.18
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 1 (build 61)
+Assembler:       Armasm.exe V5.06 update 1 (build 61)
+Linker/Locator:  ArmLink.exe V5.06 update 1 (build 61)
+Library Manager: ArmAr.exe V5.06 update 1 (build 61)
+Hex Converter:   FromElf.exe V5.06 update 1 (build 61)
+CPU DLL:         SARMCM3.DLL V5.18
+Dialog DLL:      DCM.DLL V1.13.6.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V2.0.18.0
+Dialog DLL:      TCM.DLL V1.14.8.0
+ 
+<h2>Project:</h2>
+D:\Work_place\STM32MX_prj\lisaru_diansai_tigao_1\lisaru_image\MDK-ARM\lisaru_image.uvprojx
+Project File Date:  05/21/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 1 (build 61)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'lisaru_image'
+assembling startup_stm32f407xx.s...
+compiling main.c...
+../Core/Src/main.c(1326): error:  #20: identifier "hdac" is undefined
+          
+_Lisaru_Draw_Num(0);  // ÂÅ?ËÆ?Áª?Âà?Êï?Â≠? 0
+../Core/Src/main.c(1404): warning:  #177-D: variable "n" was declared but never referenced
+  	uint8_t n = 21;
+../Core/Src/main.c(1419): error:  #169: expected a declaration
+  }
+../Core/Src/main.c(1455): warning:  #12-D: parsing restarts here after previous syntax error
+                                |
+CC_CLOCKTYPE_PCLK1|
+CC_CLOCKTYPE_PCLK2;
+../Core/Src/main.c(1456): error:  #77-D: this declaration has no storage class or type specifier
+    RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
+../Core/Src/main.c(1456): error:  #65: expected a ";"
+    RCC_ClkInitStruct.SYSCLKSource = RCC_SYSCLKSOURCE_PLLCLK;
+../Core/Src/main.c(1457): error:  #77-D: this declaration has no storage class or type specifier
+    RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
+../Core/Src/main.c(1457): error:  #65: expected a ";"
+    RCC_ClkInitStruct.AHBCLKDivider = RCC_SYSCLK_DIV1;
+../Core/Src/main.c(1458): error:  #77-D: this declaration has no storage class or type specifier
+    RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
+../Core/Src/main.c(1458): error:  #65: expected a ";"
+    RCC_ClkInitStruct.APB1CLKDivider = RCC_HCLK_DIV4;
+../Core/Src/main.c(1459): error:  #77-D: this declaration has no storage class or type specifier
+    RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
+../Core/Src/main.c(1459): error:  #65: expected a ";"
+    RCC_ClkInitStruct.APB2CLKDivider = RCC_HCLK_DIV2;
+../Core/Src/main.c(1461): error:  #169: expected a declaration
+    if (HAL_RCC_ClockConfig(&RCC_ClkInitStruct, FLASH_LATENCY_5) != HAL_OK)
+../Core/Src/main.c(1495): warning:  #12-D: parsing restarts here after previous syntax error
+    sConfig.DAC_Trigger = 
+AC_TRIGGER_T6_TRGO;
+../Core/Src/main.c(1496): error:  #77-D: this declaration has no storage class or type specifier
+    sConfig.DAC_OutputBuffer = DAC_OUTPUTBUFFER_DISABLE;
+../Core/Src/main.c(1496): error:  #65: expected a ";"
+    sConfig.DAC_OutputBuffer = DAC_OUTPUTBUFFER_DISABLE;
+../Core/Src/main.c(1497): error:  #169: expected a declaration
+    if (HAL_DAC_ConfigChannel(&hdac, &sConfig, DAC_CHANNEL_1) != HAL_OK)
+../Core/Src/main.c(1541): warning:  #12-D: parsing restarts here after previous syntax error
+    sMasterConfig.MasterSlaveMode = 
+IM_MASTERSLAVEMODE_DISABLE;
+../Core/Src/main.c(1542): error:  #169: expected a declaration
+    if (HAL_TIMEx_MasterConfigSynchronization(&htim6, &sMasterConfig) != HAL_OK)
+../Core/Src/main.c(1579): warning:  #12-D: parsing restarts here after previous syntax error
+    sMasterConfig.MasterSlaveMode = 
+IM_MASTERSLAVEMODE_DISABLE;
+../Core/Src/main.c(1580): error:  #169: expected a declaration
+    if (HAL_TIMEx_MasterConfigSynchronization(&htim7, &sMasterConfig) != HAL_OK)
+../Core/Src/main.c(1661): warning: At end of source:  #12-D: parsing restarts here after previous syntax error
+../Core/Src/main.c(1350): error:  #114: function "MX_GPIO_Init" was referenced but not defined
+  static void MX_GPIO_Init(void);
+../Core/Src/main.c(1351): error:  #114: function "MX_DMA_Init" was referenced but not defined
+  static void MX_DMA_Init(void);
+../Core/Src/main.c(1352): error:  #114: function "MX_DAC_Init" was referenced but not defined
+  static void MX_DAC_Init(void);
+../Core/Src/main.c(1353): error:  #114: function "MX_TIM6_Init" was referenced but not defined
+  static void MX_TIM6_Init(void);
+../Core/Src/main.c(1354): error:  #114: function "MX_TIM7_Init" was referenced but not defined
+  static void MX_TIM7_Init(void);
+../Core/Src/main.c: 6 warnings, 21 errors
+"lisaru_image\lisaru_image.axf" - 21 Error(s), 6 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM.CMSIS.5.8.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.5.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.2.17.1.pack
+                Keil.STM32F4xx_DFP.2.17.1
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_lisaru_image
+  D:\keil5\ARM\PACK\ARM\CMSIS\5.8.0\CMSIS\Core\Include
+  D:\keil5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.5.0
+      Include file:  CMSIS\Core\Include\tz_context.h
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
